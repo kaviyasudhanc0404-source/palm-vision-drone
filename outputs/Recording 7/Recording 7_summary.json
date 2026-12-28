@@ -1,0 +1,117 @@
+{
+  "frames_processed": 910,
+  "duration_s": 30.3,
+  "palm_detected_frames": 846,
+  "palm_detected_pct": 93.0,
+  "frames_with_target_angle": 397,
+  "detections_per_class": {
+    "ffb": 3555,
+    "trunk": 711,
+    "frond": 487,
+    "flower": 55,
+    "palm_tree": 39
+  },
+  "tracked_objects_per_class": {
+    "ffb": 148,
+    "trunk": 38,
+    "frond": 29,
+    "flower": 13,
+    "palm_tree": 4
+  },
+  "target_vertical_deg": {
+    "min": 15.44,
+    "median": 35.11,
+    "max": 48.54
+  },
+  "target_horizontal_deg": {
+    "min": -31.92,
+    "median": 3.94,
+    "max": 45.52
+  },
+  "camera_pitch_deg": {
+    "min": 35.0,
+    "median": 35.0,
+    "max": 35.0
+  },
+  "ffb_ripeness": {
+    "model": "RUNS/ripeness_dataset_run/weights/best.pt",
+    "bunches_counted": 135,
+    "per_grade": {
+      "unripe": 0,
+      "underripe": 22,
+      "ripe": 112,
+      "overripe": 1,
+      "emptybunch": 0
+    },
+    "counted_after_frames": 3
+  },
+  "ffb_weight": {
+    "estimated_total_kg": 1743.1,
+    "per_grade_kg": {
+      "unripe": 0.0,
+      "underripe": 300.0,
+      "ripe": 1430.6,
+      "overripe": 12.5,
+      "emptybunch": 0.0
+    },
+    "bunches_weighed": 135,
+    "sized_against_trunk": 5,
+    "default_weight_no_trunk": 130,
+    "per_size_class": {
+      "Small": 0,
+      "Medium": 0,
+      "Large": 5,
+      "Not sized": 130
+    },
+    "size_class_ranges": {
+      "Small": "5\u201310 kg",
+      "Medium": "10\u201315 kg",
+      "Large": "15\u201325 kg",
+      "Not sized": "12.5 kg each"
+    },
+    "scale": "0.12->5 kg, 0.2->10 kg, 0.3->15 kg, 0.45->25 kg; no trunk -> 12.5 kg",
+    "note": "estimate from bunch size next to its trunk; empty bunches are not weighed"
+  },
+  "source": "D:\\temporary\\Airei\\Test_images\\Recording 7.mp4",
+  "model": "RUNS/palm_yolo26_run/weights/best.pt",
+  "camera_tilt_source": "fixed +35.0 deg",
+  "video_codec": "H.264",
+  "processing_fps": 1.43,
+  "outputs": {
+    "video": "outputs/Recording 7/Recording 7_angles.mp4",
+    "frames_csv": "outputs/Recording 7/Recording 7_frames.csv",
+    "detections_csv": "outputs/Recording 7/Recording 7_detections.csv",
+    "timeline": "outputs/Recording 7/Recording 7_timeline.png",
+    "bunches_csv": "outputs/Recording 7/Recording 7_bunches.csv",
+    "ripeness_chart": "outputs/Recording 7/Recording 7_ripeness.png"
+  },
+  "settings": {
+    "source": "D:\\temporary\\Airei\\Test_images\\Recording 7.mp4",
+    "model": "RUNS/palm_yolo26_run/weights/best.pt",
+    "out_dir": "outputs",
+    "ripeness_model": "RUNS/ripeness_dataset_run/weights/best.pt",
+    "conf": 0.3,
+    "track_conf": 0.1,
+    "iou": 0.6,
+    "min_bunch_frames": 3,
+    "estimate_weight": true,
+    "weight_scale": null,
+    "default_bunch_kg": null,
+    "imgsz": 640,
+    "device": null,
+    "stride": 1,
+    "start_s": 0.0,
+    "max_frames": null,
+    "max_side": 1920,
+    "dfov_deg": 82.0,
+    "camera_pitch": 35.0,
+    "telemetry": null,
+    "telemetry_offset_s": 0.0,
+    "target_point": "center",
+    "hold_seconds": 1.0,
+    "brand": "Palm Tree Angle Detection  \u00b7  FFB Ripeness  \u00b7  YOLO26",
+    "font": null,
+    "show": false,
+    "crf": 18
+  }
+}
