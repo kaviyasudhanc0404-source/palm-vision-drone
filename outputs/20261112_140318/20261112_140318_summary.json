@@ -1,0 +1,81 @@
+{
+  "frames_processed": 2020,
+  "duration_s": 33.64,
+  "palm_detected_frames": 2005,
+  "palm_detected_pct": 99.3,
+  "frames_with_target_angle": 1957,
+  "detections_per_class": {
+    "trunk": 2119,
+    "ffb": 1026
+  },
+  "tracked_objects_per_class": {
+    "trunk": 11,
+    "ffb": 9
+  },
+  "target_vertical_deg": {
+    "min": -7.9,
+    "median": -0.03,
+    "max": 4.48
+  },
+  "target_horizontal_deg": {
+    "min": -17.95,
+    "median": -5.33,
+    "max": 17.52
+  },
+  "camera_pitch_deg": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0
+  },
+  "ffb_ripeness": {
+    "model": "RUNS/ripeness_dataset_run/weights/best.pt",
+    "bunches_counted": 9,
+    "per_grade": {
+      "unripe": 9,
+      "underripe": 0,
+      "ripe": 0,
+      "overripe": 0,
+      "emptybunch": 0
+    },
+    "counted_after_frames": 3
+  },
+  "source": "videos/20261112_140318.mp4",
+  "model": "RUNS/palm_yolo26_run/weights/best.pt",
+  "camera_tilt_source": "fixed +0.0 deg",
+  "video_codec": "H.264",
+  "processing_fps": 2.56,
+  "outputs": {
+    "video": "outputs/20261112_140318/20261112_140318_angles.mp4",
+    "frames_csv": "outputs/20261112_140318/20261112_140318_frames.csv",
+    "detections_csv": "outputs/20261112_140318/20261112_140318_detections.csv",
+    "timeline": "outputs/20261112_140318/20261112_140318_timeline.png",
+    "bunches_csv": "outputs/20261112_140318/20261112_140318_bunches.csv",
+    "ripeness_chart": "outputs/20261112_140318/20261112_140318_ripeness.png"
+  },
+  "settings": {
+    "source": "videos/20261112_140318.mp4",
+    "model": "RUNS/palm_yolo26_run/weights/best.pt",
+    "out_dir": "outputs",
+    "ripeness_model": "RUNS/ripeness_dataset_run/weights/best.pt",
+    "conf": 0.3,
+    "track_conf": 0.1,
+    "iou": 0.6,
+    "min_bunch_frames": 3,
+    "imgsz": 640,
+    "device": null,
+    "stride": 1,
+    "start_s": 0.0,
+    "max_frames": null,
+    "max_side": 1920,
+    "dfov_deg": 82.0,
+    "camera_pitch": null,
+    "telemetry": null,
+    "telemetry_offset_s": 0.0,
+    "target_point": "center",
+    "hold_seconds": 1.0,
+    "brand": "Palm Tree Angle Detection  \u00b7  FFB Ripeness  \u00b7  YOLO26",
+    "font": null,
+    "show": false,
+    "crf": 18
+  }
+}
