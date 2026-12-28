@@ -1,0 +1,16 @@
+Test images: 165
+Top-1 accuracy: 0.988
+Within one stage: 1.000
+Mean confidence when right: 0.994   when wrong: 0.729
+
+              precision    recall  f1-score   support
+
+      unripe      1.000     1.000     1.000        33
+   underripe      1.000     1.000     1.000        33
+        ripe      1.000     1.000     1.000        33
+    overripe      1.000     0.939     0.969        33
+  emptybunch      0.943     1.000     0.971        33
+
+    accuracy                          0.988       165
+   macro avg      0.989     0.988     0.988       165
+weighted avg      0.989     0.988     0.988       165
