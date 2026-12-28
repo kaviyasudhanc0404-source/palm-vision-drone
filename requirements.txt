@@ -1,0 +1,17 @@
+# video angle module (palm_angle)
+ultralytics>=8.4.0
+opencv-python>=4.8
+numpy>=1.24
+pillow>=10.0
+matplotlib>=3.7
+lap>=0.5.12            # ByteTrack association
+imageio-ffmpeg>=0.5    # H.264 output (LinkedIn / browser ready)
+
+# dataset pipeline (dataset_pipeline)
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+
+# development
+pytest>=8.0
+ruff>=0.5

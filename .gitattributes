@@ -1,0 +1,25 @@
+# Normalise line endings in the repository; check out with the platform's native endings.
+* text=auto
+
+*.py      text eol=lf
+*.md      text eol=lf
+*.toml    text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.csv     text eol=lf
+*.json    text eol=lf
+*.ipynb   text eol=lf
+
+# Binary files: never diffed or converted.
+*.pt      binary
+*.onnx    binary
+*.mp4     binary
+*.jpg     binary
+*.png     binary
+*.npy     binary
+*.pkl     binary
+
+# Keep notebooks and run artefacts out of GitHub's language statistics.
+*.ipynb   linguist-documentation
+RUNS/**   linguist-generated
+outputs/** linguist-generated

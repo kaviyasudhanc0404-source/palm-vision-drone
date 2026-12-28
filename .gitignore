@@ -1,0 +1,34 @@
+# --- data (large, kept locally) ---
+DATASETS/
+videos/
+
+# --- local working material ---
+dataset_pipeline/work/
+_archive/
+outputs/**/.tmp_*
+
+# --- model weights: only the two models the app uses are tracked ---
+*.pt
+*.onnx
+!RUNS/palm_yolo26_run/weights/best.pt
+!RUNS/ripeness_dataset_run/weights/best.pt
+
+# --- python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- editors / OS ---
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store

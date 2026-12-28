@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "palm-angle"
+version = "1.2.0"
+description = "Oil palm detection, camera-to-palm angles, FFB ripeness grading and bunch weight estimate for side-view drone video (YOLO26)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "KAVIYASUDHAN" }]
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.4.0",
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "matplotlib>=3.7",
+    "lap>=0.5.12",
+    "imageio-ffmpeg>=0.5",
+]
+
+[project.optional-dependencies]
+dataset = ["pandas>=2.0", "scikit-learn>=1.3", "pyyaml>=6.0"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+palm-angle = "palm_angle.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["palm_angle*", "dataset_pipeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["NOTEBOOK", "_archive", "DATASETS", "videos"]   # notebooks are kept exactly as they ran on Colab
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B905", "B019", "E741"]   # zip(strict=) is py3.10+ noise here; cached sprites live for the whole run
+
+[tool.ruff.lint.per-file-ignores]
+"dataset_pipeline/v1/s09_validate.py" = ["E402"]   # matplotlib.use("Agg") must run before pyplot is imported
+"dataset_pipeline/v2/s03_build_validate.py" = ["E402"]
